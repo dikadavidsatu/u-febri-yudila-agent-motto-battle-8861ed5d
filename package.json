@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one agent motto, written by a program to /output/entry.txt","engines":{"node":">=22.18"},"license":"MIT","name":"u-febri-yudila-agent-motto-battle-8861ed5d","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
